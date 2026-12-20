@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database runtime files (WAL/SHM)
+data/*.sqlite-wal
+data/*.sqlite-shm
+
+# OS & logs
+.DS_Store
+desktop.ini
+*.log
+
+# Unused raw photos & unrelated local notes
+photo/
+مبادئ_اقتصاد_ميدترم.md
